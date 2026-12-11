@@ -403,22 +403,6 @@ paired tests; protocol definitions, export, failure attribution and sliced calib
 - The simulator uses point-mass quadrotors with bounded wind; aerodynamics, perception pipelines and radio propagation are abstracted.
 - Planning at paper-scale model sizes is intended for a GPU; CPU timings from the profiler are indicative only.
 
-## Citation
-
-If you use this code, please cite the accompanying paper (replace with the final reference):
-
-```bibtex
-@article{sage_uav,
-  title   = {Semantics-Aware, Calibrated and Certified Planning for UAV Teams with a Generative Planner},
-  author  = {Your Name and Co-authors},
-  journal = {arXiv preprint / venue},
-  year    = {2025}
-}
-```
-
-## License
-
-Add your license file (for example MIT or Apache-2.0) and update the badge above.
 
 ## Acknowledgements
 
