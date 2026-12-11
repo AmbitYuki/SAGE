@@ -1,0 +1,7 @@
+name: ablation_s2_quick
+protocol: ablation
+method: sage
+scenarios: [S2]
+seeds: 3
+only: [full, isotropic_radius, gaussian_region, no_connectivity_row, periodic_trigger]
+overrides: []

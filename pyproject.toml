@@ -1,0 +1,10 @@
+[project]
+name = "sage-uav"
+version = "0.1.0"
+description = "Semantics-aware, calibrated and certified planning for UAV teams with a diffusion planner"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "torch", "osqp", "clarabel", "matplotlib"]
+
+[tool.pytest.ini_options]
+markers = ["slow: end-to-end smoke tests that run simulation and training"]
+testpaths = ["tests"]

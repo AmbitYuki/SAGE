@@ -1,0 +1,8 @@
+name: robustness
+protocol: robustness
+method: sage
+scenarios: [S1, S2, S3, S4]
+seeds: 20
+seed0: 1000
+overrides: []
+caption: "Protocol robustness"
